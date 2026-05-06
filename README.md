@@ -1,4 +1,4 @@
-# IntelligentAudioEnchanter
+# IntelligentAudioReconditioner
 This is a small project that utilizes deep learning in order to enchance low fidelity audio files, such as a poorly recorded lecture,
 in order to make the audio understandable, and (planned) to provide a transcript of said reconditioned audio.
 
